@@ -1,0 +1,6 @@
+{
+  "name": "Мой Адвокат",
+  "description": "Премиальный цифровой юридический сервис для консультаций, правового анализа документов и автоматического составления соглашений в реальном времени.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
